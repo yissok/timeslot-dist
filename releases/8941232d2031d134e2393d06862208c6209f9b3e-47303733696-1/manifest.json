@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1",
+  "app": "timeslot",
+  "global": "__sveltekit_13ioa6z",
+  "start": "_app/immutable/entry/start.B1-e34XX.js",
+  "appEntry": "_app/immutable/entry/app.BhzRXrgm.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/entry/start.B1-e34XX.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/BiPPZ6yU.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/BX0_6QiP.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/DyLf4k90.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/entry/app.BhzRXrgm.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/C0qNSxE-.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/CK8Ket9K.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/F6ccn4Nh.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/chunks/CBMTjDXW.js",
+    "https://yissok.github.io/timeslot-dist/releases/8941232d2031d134e2393d06862208c6209f9b3e-47303733696-1/_app/immutable/nodes/0.w9NRMfZ1.js"
+  ],
+  "social": {
+    "title": "Timeslot",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover"
+}
